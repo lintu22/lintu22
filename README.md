@@ -4,7 +4,9 @@ Senior Software Engineer based in Manchester. I work across the full stack — P
 
 I came into engineering through design — Digital Media Production degree, years of web and front-end work before going progressively deeper into the stack. That background means I care a lot about how software actually feels to use, not just whether it ships.
 
-`Python` · `Node.js` · `TypeScript` · `React / Next.js` · `AWS` · `Lambda` · `DynamoDB` · `Bedrock` · `Terraform` · `MCP Servers` · `REST APIs` · `TDD`
+In my personal projects, I'm focusing on React Native applications that deploy on Android and IOS and finding ways to integrate useful AI features.
+
+`Python` · `Node.js` · `TypeScript` · `React / Next.js` · `AWS` · `Lambda` · `DynamoDB` · `Bedrock` · `Terraform` · `MCP Servers` · `REST APIs` · `TDD` · `React Native` · `Expo`
 
 ---
 
