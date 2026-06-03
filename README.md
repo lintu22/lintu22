@@ -1,35 +1,13 @@
-# Hi, I'm Lauren! 👋
+# Hey, I'm Lauren
 
-### Senior Software Engineer 
+Senior Software Engineer based in Manchester. I work across the full stack — Python, Node.js, React, and AWS — currently building AI agent APIs and cloud infrastructure in InsurTech.
 
-Based in Manchester UK with over a decade of expertise. I am a self-driven and proactive engineer who excels at tackling challenging projects that push the boundaries of software engineering. 
+I came into engineering through design — Digital Media Production degree, years of web and front-end work before going progressively deeper into the stack. That background means I care a lot about how software actually feels to use, not just whether it ships.
 
-I specialise in building **SaaS products** and **full stack solutions**, with a current focus on API development and cloud infrastructure. My unique creative background and design experience allow me to build user-centric software, ensuring a seamless bridge between engineering and design.
+In my personal projects, I'm focusing on React Native applications that deploy on Android and IOS and finding ways to integrate useful AI features.
 
----
-
-### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Backend & Infra** | Python, Terraform (IaC), AWS (Bedrock/Agent Core), MCP Servers, REST APIs, Swagger/OpenAPI, Supabase, JSON, CI/CD|
-| **Frontend & Mobile** | React, Next.js, TypeScript, React Native, HTML, CSS/SCSS, JavaScript, JQuery, Bootstrap |
-| **Testing & Quality** | TDD (Jest, Pytest, Cypress, Karate) |
-| **Design & Tools** | Figma, Photoshop, Adobe XD, Git, Gitlab |
+`Python` · `Node.js` · `TypeScript` · `React / Next.js` · `AWS` · `Lambda` · `DynamoDB` · `Bedrock` · `Terraform` · `MCP Servers` · `REST APIs` · `TDD` · `React Native` · `Expo`
 
 ---
 
-### Currently Working On
-
-* **API Excellence:** Building reliable RESTful APIs utilising **Swagger** for comprehensive documentation and technical clarity.
-* **AI Orchestration:** Leveraging **Python** to orchestrate Strands agents and integrate **AWS Bedrock Agent Core** within AWS environments.
-* **Automation:** Developing custom Python-based tools and validation scripts to automate infrastructure health checks and ensure environment integrity.
-* **React Native:** Building mobile applications using **React Native** and **Expo** to provide a seamless user experience.
-
----
-
-### Connect with me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/latildarich)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lintu22)
-
----
