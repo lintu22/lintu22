@@ -1,13 +1,16 @@
-# Hey, I'm Lauren
+# Lauren Richards - Senior Creative Engineer
 
-Senior Software Engineer based in Manchester. I work across the full stack using Python, Node.js, React, and AWS. I'm currently working building AI agent APIs and cloud infrastructure in InsurTech day-to-day.
+Hi, I'm Lauren, a senior design engineer working in InsurTech, building software in a fast-paced, regulated industry that still leaves room for good design.
 
-I came into engineering through design with a Digital Media Production degree, years of web and front-end work before going progressively deeper into the stack. That background means I care a lot about how software actually feels to use as well as how it performs.
+I started out in web design and creative production, moved into reviewing and directing UI design decisions as a team lead, and then fully into engineering. I'm still design-literate today, regularly reviewing and shaping UI/UX work for practising product designers.
 
-In my personal projects, I'm focusing on React Native applications that deploy on Android and IOS and finding ways to integrate useful AI features.
+Most recently I've been contributing to the architecture of a greenfield AI product on AWS, including Bedrock AgentCore, API Gateway, Lambda, DynamoDB and ALB, to name a few.
 
-`Python` · `Node.js` · `TypeScript` · `React / Next.js` · `AWS` · `Lambda` · `DynamoDB` · `Bedrock` · `Terraform` · `MCP Servers` · `REST APIs` · `TDD` · `React Native` · `Expo`
+Working across both disciplines means I bring a user-focused mindset, with strong UX and accessibility instincts built in from years of design-to-code delivery.
+
+`TypeScript` · `React / Next.js` · `AWS` · `Figma` · `Design Systems` · `Python` · `React Native` · `Expo` · `HTML` · `CSS/SASS/LESS` · `REST APIs` · `TDD` · `Agentic AI Development` · `WCAG`
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B6?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/latildarich)
+[![Website](https://img.shields.io/badge/laurenrichards.co.uk-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://laurenrichards.co.uk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/latildarich)
