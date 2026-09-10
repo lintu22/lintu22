@@ -1,6 +1,6 @@
 # Lauren Richards - Senior Creative Engineer
 
-Hi, I'm Lauren, a senior design engineer working in InsurTech, building software in a fast-paced, regulated industry that still leaves room for good design.
+Hi, I'm Lauren, a senior software engineer working in InsurTech, building software in a fast-paced, regulated industry that still leaves room for good design.
 
 I started out in web design and creative production, moved into reviewing and directing UI design decisions as a team lead, and then fully into engineering. I'm still design-literate today, regularly reviewing and shaping UI/UX work for practising product designers.
 
